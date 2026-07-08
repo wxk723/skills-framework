@@ -1,0 +1,37 @@
+{
+  "name": "@wxk/skills-framework",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Matt Pocock style skills management framework — define, dispatch, sync AI coding rules",
+  "license": "MIT",
+  "keywords": ["skills", "ai-agent", "claude-code", "matt-pocock", "code-generation"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./generators": {
+      "types": "./dist/generators/index.d.ts",
+      "import": "./dist/generators/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "skills": "./dist/cli.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "jiti": "^2.4.2",
+    "minimatch": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
