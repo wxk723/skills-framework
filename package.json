@@ -4,6 +4,9 @@
   "version": "1.0.0",
   "description": "Matt Pocock style skills management framework — define, dispatch, sync AI coding rules",
   "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
   "keywords": ["skills", "ai-agent", "claude-code", "matt-pocock", "code-generation"],
   "exports": {
     ".": {
@@ -24,7 +27,15 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wxk723/skills-framework.git"
   },
   "dependencies": {
     "jiti": "^2.4.2",
