@@ -1,5 +1,5 @@
 {
-  "name": "@wxk/skills-framework",
+  "name": "@wxk723/skills-framework",
   "type": "module",
   "version": "1.0.0",
   "description": "Matt Pocock style skills management framework — define, dispatch, sync AI coding rules",
@@ -35,7 +35,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/wxk723/skills-framework.git"
+    "url": "https://github.com/wxk723723/skills-framework.git"
   },
   "dependencies": {
     "jiti": "^2.4.2",

@@ -15,7 +15,7 @@
  *
  * 使用示例：
  * ```ts
- * import { createTracker } from '@wxk/skills-framework'
+ * import { createTracker } from '@wxk723/skills-framework'
  * const tracker = createTracker(registry, config)
  * const overview = tracker.getUsageOverview()
  * console.log(overview.deadSkills)

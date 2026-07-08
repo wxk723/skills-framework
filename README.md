@@ -1,4 +1,4 @@
-# @wxk/skills-framework
+# @wxk723/skills-framework
 
 基于 Matt Pocock Skills 三源模型的通用技能调度框架，为 AI 编程助手提供结构化技能管理系统。
 
@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @wxk/skills-framework minimatch
+pnpm add @wxk723/skills-framework minimatch
 ```
 
 ## 快速开始
@@ -26,8 +26,8 @@ import {
   createDispatcher,
   createTracker,
   createSyncEngine
-} from '@wxk/skills-framework'
-import { SkillPhase } from '@wxk/skills-framework'
+} from '@wxk723/skills-framework'
+import { SkillPhase } from '@wxk723/skills-framework'
 
 // 1. 定义项目配置
 const config = defineConfig({
@@ -60,8 +60,8 @@ const config = defineConfig({
 })
 
 // 2. 定义技能
-import { defineSkill } from '@wxk/skills-framework'
-import { SkillPhase, SkillInvocation } from '@wxk/skills-framework'
+import { defineSkill } from '@wxk723/skills-framework'
+import { SkillPhase, SkillInvocation } from '@wxk723/skills-framework'
 
 const mySkill = defineSkill()
   .id('my-coding-standard')

@@ -1,5 +1,5 @@
 /**
- * @wxk/skills-framework — 技能调度框架
+ * @wxk723/skills-framework — 技能调度框架
  *
  * 基于 Matt Pocock Skills 三源模型的通用技能管理系统。
  * 任何项目均可通过 defineConfig() 注入专属配置来使用这套技能调度+同步体系。
@@ -24,7 +24,7 @@
  * ## 快速开始
  *
  * ```ts
- * import { defineConfig, createRegistry, createDispatcher, createTracker, createSyncEngine } from '@wxk/skills-framework'
+ * import { defineConfig, createRegistry, createDispatcher, createTracker, createSyncEngine } from '@wxk723/skills-framework'
  *
  * // 1. 定义项目配置
  * const config = defineConfig({

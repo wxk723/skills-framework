@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * @wxk/skills-framework CLI
+ * @wxk723/skills-framework CLI
  *
  * 统一命令行入口，支持子命令模式。
  * 通过 jiti 动态加载项目根目录的 skills.config.ts。
@@ -67,7 +67,7 @@ const cmd = args[0]
 
 const printUsage = () => {
   console.log(`
-@wxk/skills-framework CLI
+@wxk723/skills-framework CLI
 
 用法:
   skills sync                     全量同步 AGENTS.md + SKILL.md

@@ -10,7 +10,7 @@
  *
  * 使用示例：
  * ```ts
- * import { createSessionTracker } from '@wxk/skills-framework'
+ * import { createSessionTracker } from '@wxk723/skills-framework'
  *
  * const tracker = createSessionTracker({ dataDir: '/path/to/data' })
  * tracker.record('创建商品详情页面')
